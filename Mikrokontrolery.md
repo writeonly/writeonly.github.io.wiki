@@ -4,7 +4,7 @@
   * 8051? Można podłączyć zewnątrzny ram. DO kogo jeszcze można było podłączyć zewnętrzny ram?
   * Jakaś atmega? która?
 * Największe ośmiobitowce?
-  * Atmega256?
+  * ATmega2560?
   * XMega? Jaka?
   * Pic? Jaki?
   * Motorole?
