@@ -4,9 +4,9 @@
   * 8051? Można podłączyć zewnątrzny ram. DO kogo jeszcze można było podłączyć zewnętrzny ram?
   * Jakaś atmega? która?
 * Największe ośmiobitowce?
-  * ATmega2560? 8K
+  * ATmega2561? SRAM 8K 
   * XMega? Jaka?
-  * Pic? Jaki?
+  * Pic18? PIC18F? PIC18F67J60? Jaki?
   * Motorole?
 * Ośmiobitowce z USB?
   * Atmega42?
