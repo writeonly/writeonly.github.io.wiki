@@ -7,5 +7,6 @@
   * Atmega256?
   * XMega? Jaka?
   * Pic? Jaki?
+  * Motorole?
 * Ośmiobitowce z USB?
   * Atmega42?
