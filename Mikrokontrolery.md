@@ -44,5 +44,5 @@
   * EEPROM 
     * EEPROM - I2C - 256kB - https://botland.com.pl/gravity-konwertery-i-przetworniki/13242-dfrobot-gravity-modul-z-pamiecia-eeprom-i2c-256kb-5903351243667.html
     * https://botland.com.pl/pamieci-eeprom/17704-st25dv16k-tag-rfid-z-pamiecia-eeprom-16kb-i2c-stemma-qtqwiic-adafruit-4701-5904422354541.html
-    * EEPROM - I2C - 256kB - https://botland.com.pl/pamieci-eeprom/20236-dodatkowa-pamiec-eeprom-i2c-qwiic-512kb-sparkfun-com-18355-5904422352233.html
+    * EEPROM - I2C Qwiic - 512kb - SparkFun COM-18355 - https://botland.com.pl/pamieci-eeprom/20236-dodatkowa-pamiec-eeprom-i2c-qwiic-512kb-sparkfun-com-18355-5904422352233.html
 
