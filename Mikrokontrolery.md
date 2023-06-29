@@ -10,3 +10,22 @@
   * Motorole?
 * Ośmiobitowce z USB?
   * Atmega42?
+
+## Jak to miałoby działać? 
+
+### Wersja minimum - 
+* VM we flashu
+* Kombinatory czytane z flasha
+* Tylko wewnętrzny RAM
+
+### Wersja maximum
+* VM we flashu
+* Kompilator we flashu
+* Haskell czytany z karty
+* Kombinatory zapisywane do karty
+* Kombinatory "instalowane" do EEPROM
+
+
+
+* haske"instalowany" w EEPROM
+* "program" czytany z karty SD
