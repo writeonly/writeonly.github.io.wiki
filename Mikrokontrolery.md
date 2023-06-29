@@ -30,3 +30,10 @@
 1. Wczytaj kompilator z karty do EEPROM
 2. Wczytaj program z karty, skompiluj go i zapisz na kartę
 3. Wczytaj program z karty do EEPROM
+
+## Peryferia
+* Karta na SPI
+* 40x4 LCD
+* Klawiatura?
+* Podłączenie do komputera?
+* Pamięć zewnętrzna?
