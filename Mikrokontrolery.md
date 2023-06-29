@@ -41,5 +41,7 @@
 * Podłączenie do komputera?
 * Pamięć zewnętrzna? 
   * Porty A C
-  * EEPROM https://botland.com.pl/gravity-konwertery-i-przetworniki/13242-dfrobot-gravity-modul-z-pamiecia-eeprom-i2c-256kb-5903351243667.html
+  * EEPROM 
+    * https://botland.com.pl/gravity-konwertery-i-przetworniki/13242-dfrobot-gravity-modul-z-pamiecia-eeprom-i2c-256kb-5903351243667.html
+    * https://botland.com.pl/pamieci-eeprom/17704-st25dv16k-tag-rfid-z-pamiecia-eeprom-16kb-i2c-stemma-qtqwiic-adafruit-4701-5904422354541.html
 
