@@ -37,5 +37,6 @@
 * Karta na SPI
 * 40x4 LCD
 * Klawiatura?
+  * https://botland.com.pl/moduly-rozszerzen-unit/21897-mini-klawiatura-keyboard-cardkb-v11-atmega8a-modul-rozszerzen-unit-do-modulow-deweloperskich-m5stack-u035-b-6972934173782.html
 * Podłączenie do komputera?
 * Pamięć zewnętrzna? Porty A C
