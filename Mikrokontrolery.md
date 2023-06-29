@@ -1,0 +1,9 @@
+# Co pamiętasz?
+
+* Czy można podłączyć zewnątrzny ram?
+  * 8051? Można podłączyć zewnątrzny ram. DO kogo jeszcze można było podłączyć zewnętrzny ram?
+  * Jakaś atmega? która?
+* Największe ośmiobitowce?
+  * Atmega256?
+* Ośmiobitowce z USB?
+  * Atmega42?
