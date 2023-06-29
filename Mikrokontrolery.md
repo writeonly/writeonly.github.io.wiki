@@ -14,19 +14,19 @@
 
 ## Jak to miałoby działać? 
 
-### Wersja minimum - 
+### Wersja 0 - cross kompilacja
 * VM we flashu
 * Kombinatory czytane z flasha
-* Tylko wewnętrzny RAM
 
-### Wersja maximum
-* VM we flashu
-* Kompilator we flashu
-* Haskell czytany z karty
-* Kombinatory zapisywane do karty
-* Kombinatory "instalowane" do EEPROM
+### Poprawki
+1. Kombinatory czytane z EEPROM
+2. Kombinatory czytane z karty i przepisywane do EEPROM
+3. Kombinatory czytane z karty z systemem plików
+4. Kompilacja in situ i zapisywanie do EEPROM
+5. Kompilacja in situ i zapisywanie na kartę
+6. Kompilator czytany karty
 
-
-
-* haske"instalowany" w EEPROM
-* "program" czytany z karty SD
+### Pełny schemat kompilacji in situ
+1. Wczytaj kompilator z karty do EEPROM
+2. Wczytaj program z karty, skompiluj go i zapisz na kartę
+3. Wczytaj program z karty do EEPROM
