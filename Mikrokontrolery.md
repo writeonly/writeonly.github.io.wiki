@@ -39,4 +39,7 @@
 * Klawiatura?
   * na I2C - https://botland.com.pl/moduly-rozszerzen-unit/21897-mini-klawiatura-keyboard-cardkb-v11-atmega8a-modul-rozszerzen-unit-do-modulow-deweloperskich-m5stack-u035-b-6972934173782.html
 * Podłączenie do komputera?
-* Pamięć zewnętrzna? Porty A C
+* Pamięć zewnętrzna? 
+  * Porty A C
+  * EEPROM https://botland.com.pl/gravity-konwertery-i-przetworniki/13242-dfrobot-gravity-modul-z-pamiecia-eeprom-i2c-256kb-5903351243667.html
+
