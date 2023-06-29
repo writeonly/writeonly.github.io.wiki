@@ -5,5 +5,7 @@
   * Jakaś atmega? która?
 * Największe ośmiobitowce?
   * Atmega256?
+  * XMega? Jaka?
+  * Pic? Jaki?
 * Ośmiobitowce z USB?
   * Atmega42?
