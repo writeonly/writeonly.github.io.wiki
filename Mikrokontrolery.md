@@ -4,7 +4,7 @@
   * 8051? Można podłączyć zewnątrzny ram. DO kogo jeszcze można było podłączyć zewnętrzny ram?
   * Jakaś atmega? która?
 * Największe ośmiobitowce?
-  * ATmega1284, SRAM 16KB, EEPROM 4KB, external memory interface
+  * ATmega1284, SRAM 16KB, EEPROM 4KB, ERAM -> external memory interface
   * ATmega2561? SRAM 8KB 
   * ATxmega128A4U? SRAM 8KB
   * Pic18? PIC18F? PIC18F67J60? Jaki? SRAM 3808B 
