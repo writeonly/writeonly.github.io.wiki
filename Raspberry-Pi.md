@@ -7,6 +7,8 @@
 
 ## Raspberry Pi Pico - dodatkowe moduły
 * Wyświetlacz? 
+  * HDMI przejściówka
+    * https://botland.com.pl/raspberry-pi-pico-hat-ekspandery-wyprowadzen/19784-dvi-breakout-board-adapter-ze-zlaczem-hdmidvi-do-raspberry-pi-pico-adafruit-4984-5904422347543.html
   * Epapier? 
     * https://botland.com.pl/raspberry-pi-pico-hat-klawiatury-i-wyswietlacze/20104-wyswietlacz-e-paper-e-ink-37-480-x-280-px-spi-czarno-bialy-do-raspberry-pi-pico-waveshare-20123-5904422380175.html
     * są większe, ale nie są dedykowane do Pico
