@@ -11,6 +11,7 @@
     * https://botland.com.pl/raspberry-pi-pico-hat-klawiatury-i-wyswietlacze/20104-wyswietlacz-e-paper-e-ink-37-480-x-280-px-spi-czarno-bialy-do-raspberry-pi-pico-waveshare-20123-5904422380175.html
     * są większe, ale nie są dedykowane do Pico
 * Klawiatura?
+  * https://1upkeyboards.com/shop/keyboard-kits/diy-40-kits/pi40-keyboard-kit/#pcb-color
   * na I2C - 
     * https://botland.com.pl/moduly-rozszerzen-unit/21897-mini-klawiatura-keyboard-cardkb-v11-atmega8a-modul-rozszerzen-unit-do-modulow-deweloperskich-m5stack-u035-b-6972934173782.html
     * nie widze innej na I2C. W ogóle nie widze innej sensownej
