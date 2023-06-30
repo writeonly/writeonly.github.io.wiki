@@ -35,19 +35,13 @@
 
 ## Peryferia
 Czy to tak działa że wszystko za wyjątkeim karty pamięci i XRAMu można podpiąć po I2C?
-
 * Karta na SPI
 * 40x4 LCD, (ZX 24×32), (A 40×24), (C64 40x25, C128 80x50) 
   * ale chcem 80x24, jak?
   * 40x32 to jest 8 wyświetlaczy, z muliplekserem 3 linie plus aktywator czyli 4 linie
   * wyświetlacze na I2C
-
-
 * Podłączenie do komputera?
 * Pamięć zewnętrzna? 
   * Porty A C
-  * EEPROM 
-    * EEPROM - I2C - 256kB - https://botland.com.pl/gravity-konwertery-i-przetworniki/13242-dfrobot-gravity-modul-z-pamiecia-eeprom-i2c-256kb-5903351243667.html
-    * https://botland.com.pl/pamieci-eeprom/17704-st25dv16k-tag-rfid-z-pamiecia-eeprom-16kb-i2c-stemma-qtqwiic-adafruit-4701-5904422354541.html
-    * EEPROM - I2C Qwiic - 512kb - SparkFun COM-18355 - https://botland.com.pl/pamieci-eeprom/20236-dodatkowa-pamiec-eeprom-i2c-qwiic-512kb-sparkfun-com-18355-5904422352233.html
+
 
