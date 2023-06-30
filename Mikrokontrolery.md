@@ -34,7 +34,7 @@
 3. Wczytaj program z karty do EEPROM
 
 ## Peryferia
-Czy to tak działa że wszystko za wyjątkeim karty pamięci można podpiąć po I2C?
+Czy to tak działa że wszystko za wyjątkeim karty pamięci i XRAMu można podpiąć po I2C?
 
 * Karta na SPI
 * 40x4 LCD, (ZX 24×32), (A 40×24), (C64 40x25, C128 80x50) 
