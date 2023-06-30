@@ -38,6 +38,7 @@
 * 40x4 LCD, (ZX 24×32), (A 40×24), (C64 40x25, C128 80x50) 
   * ale chcem 80x24, jak?
   * 40x32 to jest 8 wyświetlaczy, z muliplekserem 3 linie plus aktywator czyli 4 linie
+  * wyświetlacze na I2C
 * Klawiatura?
   * na I2C - https://botland.com.pl/moduly-rozszerzen-unit/21897-mini-klawiatura-keyboard-cardkb-v11-atmega8a-modul-rozszerzen-unit-do-modulow-deweloperskich-m5stack-u035-b-6972934173782.html
 * Podłączenie do komputera?
