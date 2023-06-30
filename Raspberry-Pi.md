@@ -6,10 +6,10 @@
   * https://botland.com.pl/moduly-i-zestawy-do-raspberry-pi-pico/21575-raspberry-pi-pico-wh-rp2040-arm-cortex-m0-cyw43439-wifi-ze-zlaczami-5056561800196.html?src=raspberrypi
 
 ## Raspberry Pi Pico - dodatkowe moduły
-* Wyświetlacz? 
-  * Epapier? https://botland.com.pl/raspberry-pi-pico-hat-klawiatury-i-wyswietlacze/20104-wyswietlacz-e-paper-e-ink-37-480-x-280-px-spi-czarno-bialy-do-raspberry-pi-pico-waveshare-20123-5904422380175.html
 * Klawiatura?
   * na I2C - https://botland.com.pl/moduly-rozszerzen-unit/21897-mini-klawiatura-keyboard-cardkb-v11-atmega8a-modul-rozszerzen-unit-do-modulow-deweloperskich-m5stack-u035-b-6972934173782.html
+* Wyświetlacz? 
+  * Epapier? https://botland.com.pl/raspberry-pi-pico-hat-klawiatury-i-wyswietlacze/20104-wyswietlacz-e-paper-e-ink-37-480-x-280-px-spi-czarno-bialy-do-raspberry-pi-pico-waveshare-20123-5904422380175.html
 * EEPROM 
   * EEPROM - I2C - 256kB - https://botland.com.pl/gravity-konwertery-i-przetworniki/13242-dfrobot-gravity-modul-z-pamiecia-eeprom-i2c-256kb-5903351243667.html
   * https://botland.com.pl/pamieci-eeprom/17704-st25dv16k-tag-rfid-z-pamiecia-eeprom-16kb-i2c-stemma-qtqwiic-adafruit-4701-5904422354541.html
