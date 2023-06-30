@@ -35,7 +35,6 @@
 
 ## Peryferia
 Czy to tak działa że wszystko za wyjątkeim karty pamięci i XRAMu można podpiąć po I2C?
-* Karta na SPI
 * 40x4 LCD, (ZX 24×32), (A 40×24), (C64 40x25, C128 80x50) 
   * ale chcem 80x24, jak?
   * 40x32 to jest 8 wyświetlaczy, z muliplekserem 3 linie plus aktywator czyli 4 linie
